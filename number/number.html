@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Name</title>
+    <link rel="stylesheet" href="number.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Number Guessing Game</h1>
+    <p>Set your custom range and attempts to start!</p>
+
+    <!-- Custom Settings -->
+    <div class="settings">
+        <input type="number" id="minRange" placeholder="Min Number">
+        <input type="number" id="maxRange" placeholder="Max Number">
+        <input type="number" id="maxAttempts" placeholder="Total Attempts">
+        <button id="startGame">Start Game</button>
+    </div>
+
+    <hr>
+
+    <!-- Game Section -->
+    <div id="gameSection" class="hidden">
+        <div class="input-section">
+            <input type="number" id="guessInput" placeholder="Enter your guess">
+            <button id="submitGuess">Submit Guess</button>
+        </div>
+
+        <p id="message"></p>
+        <p id="hint"></p>
+        <p id="attempts"></p>
+
+        <button id="restartBtn" class="hidden">Restart</button>
+    </div>
+
+</div>
+
+<script src="number.js"></script>
+</body>
+</html>
